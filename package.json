@@ -1,0 +1,21 @@
+{
+  "name": "pinkish-theme",
+  "displayName": "pinkish_theme",
+  "description": "pink theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "pinkish theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/pinkish theme-color-theme.json"
+      }
+    ]
+  }
+}
