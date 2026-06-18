@@ -15,7 +15,7 @@
       {
         "label": "pinkish theme",
         "uiTheme": "vs-dark",
-        "path": "./themes/pinkish theme-color-theme.json"
+        "path": "./themes/pinkish_theme-color-theme.json"
       }
     ]
   }
