@@ -1,8 +1,9 @@
 {
   "name": "pinkish-theme",
   "displayName": "pinkish_theme",
-  "description": "pink theme",
+  "description": "Pinkish Theme",
   "version": "0.0.1",
+  "publisher": "irenealcaine",
   "engines": {
     "vscode": "^1.125.0"
   },
