@@ -15,8 +15,6 @@
 		
 		"tab.inactiveBackground": "#080616",         
 		"tab.inactiveForeground": "#5b577d",         
-		
-		"editorGroupHeader.tabsBackground": "#060410", 
 
 		"activityBar.background": "#090717",
 		"activityBar.foreground": "#f562bf",
@@ -26,6 +24,17 @@
 		"sideBarTitle.foreground": "#c084fc",
 		"statusBar.background": "#060410",
 		"statusBar.foreground": "#e2daeb",
+
+		"editorGroupHeader.tabsBackground": "#090717", 
+		"editorGroup.emptyBackground": "#0e0c22",      
+
+		"breadcrumb.background": "#0e0c22",          
+		"breadcrumb.foreground": "#5b577d",          
+		"breadcrumb.focusForeground": "#c084fc",     
+		"breadcrumb.activeSelectionForeground": "#f562bf", 
+
+		"editorGroupHeader.tabsBorder": "#090717",
+		"editor.lineHighlightBackground": "#161333"
 	},
 	"tokenColors": [
 		{
