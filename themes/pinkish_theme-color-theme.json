@@ -3,6 +3,21 @@
 	"colors": {
 		"editor.background": "#0e0c22",
 		"editor.foreground": "#e2daeb",
+
+		"titleBar.activeBackground": "#090717",      
+		"titleBar.activeForeground": "#c084fc",      
+		"titleBar.inactiveBackground": "#060410",    
+		"titleBar.inactiveForeground": "#5b577d",
+
+		"tab.activeBackground": "#0e0c22",           
+		"tab.activeForeground": "#f562bf",           
+		"tab.activeBorderTop": "#d946ef",            
+		
+		"tab.inactiveBackground": "#080616",         
+		"tab.inactiveForeground": "#5b577d",         
+		
+		"editorGroupHeader.tabsBackground": "#060410", 
+
 		"activityBar.background": "#090717",
 		"activityBar.foreground": "#f562bf",
 		"activityBarBadge.background": "#a855f7",
@@ -10,7 +25,7 @@
 		"sideBar.background": "#090717",
 		"sideBarTitle.foreground": "#c084fc",
 		"statusBar.background": "#060410",
-		"statusBar.foreground": "#e2daeb"
+		"statusBar.foreground": "#e2daeb",
 	},
 	"tokenColors": [
 		{
