@@ -1,16 +1,82 @@
-# pinkish-theme README
+# Pinkish Theme
 
-## Working with Markdown
+Tema oscuro para Visual Studio Code con paleta de colores rosas y purpuras.
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+## Descripcion
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+Pinkish Theme es un tema oscuro para VS Code que utiliza una paleta de colores vibrantes de tonos rosas, purpuras y magentas sobre un fondo oscuro. Diseñado para ofrecer una experiencia visual agradable y cómoda durante sesiones largas de programacion.
 
-## For more information
+## Paleta de colores
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+| Elemento | Color |
+| --- | --- |
+| Fondo | #0e0c22 |
+| Texto | #e2daeb |
+| Rosa primario | #f562bf |
+| Magenta | #d946ef |
+| Purpura | #a855f7 |
+| Purpura claro | #c084fc |
+| Rosa | #f472b6 |
+| Rosa caliente | #ff79c6 |
+| Indigo | #725cf0 |
+| Fucsia | #e879f9 |
 
-**Enjoy!**
+## Caracteristicas
+
+- Fondo oscuro con contraste suave
+- Syntax highlighting para multiples lenguajes
+- Soporte para JavaScript, TypeScript, HTML, CSS, JSON y Markdown
+- Colores diferenciados para variables, funciones, clases y strings
+- Niveles de anidacion en JSON con colores progresivos
+- Comentarios en estilo italico
+- Barra de titulo, tabs y sidebar personalizados
+- Activity bar y status bar tematizados
+
+## Instalacion
+
+### Desde VSIX
+
+1. Descarga el archivo `pinkish-theme-0.0.1.vsix`
+2. En VS Code, presiona `Ctrl+Shift+P` (o `Cmd+Shift+P` en macOS)
+3. Selecciona "Extensions: Install from VSIX..."
+4. Selecciona el archivo descargado
+
+### Desde el repositorio
+
+```bash
+git clone https://github.com/irenealcaine/pinkish_theme
+cd pinkish_theme
+npm install -g @vscode/vsce
+vsce package
+```
+
+Luego instala el archivo `.vsix` generado desde VS Code.
+
+## Uso
+
+1. Abre VS Code
+2. Presiona `Ctrl+K Ctrl+T` (o `Cmd+K Cmd+T` en macOS) para abrir el selector de temas
+3. Selecciona "pinkish theme"
+
+## Estructura del proyecto
+
+```
+pinkish_theme/
+├── themes/
+│   └── pinkish_theme-color-theme.json  # Definicion del tema
+├── package.json                        # Metadatos de la extension
+├── CHANGELOG.md                        # Registro de cambios
+└── README.md                           # Esta documentacion
+```
+
+## Lenguajes soportados
+
+- JavaScript / TypeScript
+- HTML / CSS / SCSS / Sass / Less
+- JSON
+- Markdown
+- Git (estados de archivos)
+
+## Requisitos
+
+- Visual Studio Code >= 1.125.0
