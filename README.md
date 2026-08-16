@@ -1,55 +1,40 @@
 # Pinkish Theme
 
-Tema oscuro para Visual Studio Code con paleta de colores rosas y purpuras.
+Dark theme for Visual Studio Code with pink and purple color palette.
 
-## Descripcion
+Pinkish Theme is a dark theme for VS Code that uses a vibrant palette of pinks, purples and magentas over a dark background. Designed to provide a pleasant and comfortable visual experience during long coding sessions.
 
-Pinkish Theme es un tema oscuro para VS Code que utiliza una paleta de colores vibrantes de tonos rosas, purpuras y magentas sobre un fondo oscuro. Diseñado para ofrecer una experiencia visual agradable y cómoda durante sesiones largas de programacion.
+<img src="theme.png" alt="Pinkish theme preview" width="600">
 
-## Paleta de colores
+## Features
 
-| Elemento | Color |
-| --- | --- |
-| Fondo | #0e0c22 |
-| Texto | #e2daeb |
-| Rosa primario | #f562bf |
-| Magenta | #d946ef |
-| Purpura | #a855f7 |
-| Purpura claro | #c084fc |
-| Rosa | #f472b6 |
-| Rosa caliente | #ff79c6 |
-| Indigo | #725cf0 |
-| Fucsia | #e879f9 |
+- Dark background with soft contrast
+- Syntax highlighting for multiple languages
+- Support for JavaScript, TypeScript, HTML, CSS, JSON and Markdown
+- Differentiated colors for variables, functions, classes and strings
+- JSON nesting levels with progressive colors
+- Comments in italic style
+- Customized title bar, tabs and sidebar
+- Themed activity bar and status bar
 
-## Caracteristicas
+## Installation
 
-- Fondo oscuro con contraste suave
-- Syntax highlighting para multiples lenguajes
-- Soporte para JavaScript, TypeScript, HTML, CSS, JSON y Markdown
-- Colores diferenciados para variables, funciones, clases y strings
-- Niveles de anidacion en JSON con colores progresivos
-- Comentarios en estilo italico
-- Barra de titulo, tabs y sidebar personalizados
-- Activity bar y status bar tematizados
+### From VS Code Marketplace
 
-## Instalacion
+1. Open VS Code and go to the Extensions view (`Ctrl+Shift+X` or `Cmd+Shift+X` on macOS)
+2. Search for **"pinkish theme"**
+3. Click "Install"
 
-### Desde el Marketplace de VS Code
+You can also install it from the Marketplace in your browser: [marketplace.visualstudio.com](https://marketplace.visualstudio.com)
 
-1. Abre VS Code y ve a la vista de Extensiones (`Ctrl+Shift+X` o `Cmd+Shift+X` en macOS)
-2. Busca **"pinkish theme"**
-3. Haz clic en "Instalar"
+### From VSIX
 
-Tambien puedes instalarlo desde el Marketplace en el navegador: [marketplace.visualstudio.com](https://marketplace.visualstudio.com)
+1. Download the `pinkish-theme-0.0.2.vsix` file
+2. In VS Code, press `Ctrl+Shift+P` (or `Cmd+Shift+P` on macOS)
+3. Select "Extensions: Install from VSIX..."
+4. Select the downloaded file
 
-### Desde VSIX
-
-1. Descarga el archivo `pinkish-theme-0.0.2.vsix`
-2. En VS Code, presiona `Ctrl+Shift+P` (o `Cmd+Shift+P` en macOS)
-3. Selecciona "Extensions: Install from VSIX..."
-4. Selecciona el archivo descargado
-
-### Desde el repositorio
+### From the repository
 
 ```bash
 git clone https://github.com/irenealcaine/pinkish_theme
@@ -58,35 +43,35 @@ npm install -g @vscode/vsce
 vsce package
 ```
 
-Luego instala el archivo `.vsix` generado desde VS Code.
+Then install the generated `.vsix` file from VS Code.
 
-## Uso
+## Usage
 
-1. Abre VS Code
-2. Presiona `Ctrl+K Ctrl+T` (o `Cmd+K Cmd+T` en macOS) para abrir el selector de temas
-3. Selecciona "pinkish theme"
+1. Open VS Code
+2. Press `Ctrl+K Ctrl+T` (or `Cmd+K Cmd+T` on macOS) to open the theme picker
+3. Select "pinkish theme"
 
-## Estructura del proyecto
+## Project structure
 
 ```
 pinkish_theme/
 ├── themes/
-│   └── pinkish_theme-color-theme.json  # Definicion del tema
-├── package.json                        # Metadatos de la extension
-├── icon.png                            # Icono de la extension
-├── LICENSE                             # Licencia MIT
-├── CHANGELOG.md                        # Registro de cambios
-└── README.md                           # Esta documentacion
+│   └── pinkish_theme-color-theme.json  # Theme definition
+├── package.json                        # Extension metadata
+├── icon.png                            # Extension icon
+├── LICENSE                             # MIT license
+├── CHANGELOG.md                        # Changelog
+└── README.md                           # This documentation
 ```
 
-## Lenguajes soportados
+## Supported languages
 
 - JavaScript / TypeScript
 - HTML / CSS / SCSS / Sass / Less
 - JSON
 - Markdown
-- Git (estados de archivos)
+- Git (file states)
 
-## Requisitos
+## Requirements
 
 - Visual Studio Code >= 1.125.0
