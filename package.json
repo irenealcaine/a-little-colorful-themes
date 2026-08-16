@@ -2,8 +2,9 @@
   "name": "pinkish-theme",
   "displayName": "pinkish_theme",
   "description": "Pinkish Theme",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "irenealcaine",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.125.0"
   },
