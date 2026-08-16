@@ -5,6 +5,7 @@
   "version": "0.0.2",
   "publisher": "irenealcaine",
   "license": "MIT",
+  "icon": "icon.png",
   "engines": {
     "vscode": "^1.125.0"
   },

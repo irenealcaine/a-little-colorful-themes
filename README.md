@@ -34,9 +34,17 @@ Pinkish Theme es un tema oscuro para VS Code que utiliza una paleta de colores v
 
 ## Instalacion
 
+### Desde el Marketplace de VS Code
+
+1. Abre VS Code y ve a la vista de Extensiones (`Ctrl+Shift+X` o `Cmd+Shift+X` en macOS)
+2. Busca **"pinkish theme"**
+3. Haz clic en "Instalar"
+
+Tambien puedes instalarlo desde el Marketplace en el navegador: [marketplace.visualstudio.com](https://marketplace.visualstudio.com)
+
 ### Desde VSIX
 
-1. Descarga el archivo `pinkish-theme-0.0.1.vsix`
+1. Descarga el archivo `pinkish-theme-0.0.2.vsix`
 2. En VS Code, presiona `Ctrl+Shift+P` (o `Cmd+Shift+P` en macOS)
 3. Selecciona "Extensions: Install from VSIX..."
 4. Selecciona el archivo descargado
@@ -65,6 +73,8 @@ pinkish_theme/
 ├── themes/
 │   └── pinkish_theme-color-theme.json  # Definicion del tema
 ├── package.json                        # Metadatos de la extension
+├── icon.png                            # Icono de la extension
+├── LICENSE                             # Licencia MIT
 ├── CHANGELOG.md                        # Registro de cambios
 └── README.md                           # Esta documentacion
 ```
