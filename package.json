@@ -1,8 +1,8 @@
 {
-  "name": "pinkish-theme",
-  "displayName": "pinkish_theme",
-  "description": "Pinkish Theme",
-  "version": "0.0.4",
+  "name": "a-little-colorful-themes",
+  "displayName": "A Little Colorful Themes",
+  "description": "A collection of colorful dark themes for Visual Studio Code",
+  "version": "0.0.1",
   "publisher": "irenealcaine",
   "license": "MIT",
   "icon": "icon.png",
@@ -15,14 +15,14 @@
   "contributes": {
     "themes": [
       {
-        "label": "pinkish theme",
+        "label": "A Little Colorful: Pinkish",
         "uiTheme": "vs-dark",
-        "path": "./themes/pinkish_theme-color-theme.json"
+        "path": "./themes/pinkish-color-theme.json"
       }
     ]
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/irenealcaine/pinkish_theme"
+    "url": "https://github.com/irenealcaine/a-little-colorful-themes"
   }
 }
