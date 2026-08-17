@@ -1,6 +1,6 @@
 {
   "name": "a-little-colorful-themes",
-  "displayName": "A Little Colorful Themes",
+  "displayName": "A little colorful themes",
   "description": "A collection of colorful dark themes for Visual Studio Code",
   "version": "0.0.1",
   "publisher": "irenealcaine",
@@ -15,9 +15,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "A Little Colorful: Pinkish",
+        "label": "A Little Pink Theme",
         "uiTheme": "vs-dark",
-        "path": "./themes/pinkish-color-theme.json"
+        "path": "./themes/pink-color-theme.json"
       }
     ]
   },
