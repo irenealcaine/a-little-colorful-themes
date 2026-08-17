@@ -18,6 +18,21 @@
         "label": "A Little Pink Theme",
         "uiTheme": "vs-dark",
         "path": "./themes/pink-color-theme.json"
+      },
+      {
+        "label": "A Little Blue Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blue-color-theme.json"
+      },
+      {
+        "label": "A Little Green Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/green-color-theme.json"
+      },
+      {
+        "label": "A Little Orange Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/orange-color-theme.json"
       }
     ]
   },

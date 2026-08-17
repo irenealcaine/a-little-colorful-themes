@@ -4,9 +4,21 @@ A collection of colorful dark themes for Visual Studio Code. Pick the one you li
 
 ## Themes
 
-### A Little Colorful: Pinkish
+### A Little Pink Theme
 
 Dark theme with a vibrant palette of pinks, purples and magentas over a dark background.
+
+### A Little Blue Theme
+
+Dark theme with a palette of blues, electric blues and turquoises over a very dark blue background.
+
+### A Little Green Theme
+
+Dark theme with a palette of light greens and limes over a very dark green background.
+
+### A Little Orange Theme
+
+Dark theme with a palette of oranges and yellows over a very dark brown background.
 
 ## Installation
 
@@ -21,8 +33,11 @@ Dark theme with a vibrant palette of pinks, purples and magentas over a dark bac
 ```
 a-little-colorful-themes/
 ├── themes/
-│   └── pinkish-color-theme.json      # Pinkish theme definition
-├── package.json                      # Extension metadata
+│   ├── pink-color-theme.json          # Pink theme definition
+│   ├── blue-color-theme.json          # Blue theme definition
+│   ├── green-color-theme.json         # Green theme definition
+│   └── orange-color-theme.json        # Orange theme definition
+├── package.json                       # Extension metadata
 ├── icon.png                          # Extension icon
 ├── LICENSE                           # MIT license
 ├── CHANGELOG.md                      # Changelog
