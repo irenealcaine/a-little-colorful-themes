@@ -1,28 +1,38 @@
 # A Little Colorful Themes
 
-A collection of colorful dark themes for Visual Studio Code. Pick the one you like and enjoy colorful, comfortable coding.
+A collection of colorful **dark** themes for Visual Studio Code. Pick the one you like and enjoy colorful, comfortable coding.
 
 ## Themes
 
 ### A Little Pink Theme
 
-Dark theme with a vibrant palette of pinks, purples and magentas over a dark background.
+Vibrant palette of pinks, purples and magentas.
+
+![A Little Pink Theme](images/pink.png)
 
 ### A Little Blue Theme
 
-Dark theme with a palette of blues, electric blues and turquoises over a very dark blue background.
+Palette of blues, electric blues and turquoises.
+
+![A Little Blue Theme](images/blue.png)
 
 ### A Little Green Theme
 
-Dark theme with a palette of light greens and limes over a very dark green background.
+Palette of light greens and limes.
+
+![A Little Green Theme](images/green.png)
 
 ### A Little Orange Theme
 
-Dark theme with a palette of oranges and yellows over a very dark brown background.
+Palette of oranges and yellows.
+
+![A Little Orange Theme](images/orange.png)
 
 ### A Little Rainbow Theme
 
-Dark theme with a palette of all rainbow colors over a dark gray, almost black background.
+Palette of all rainbow colors.
+
+![A Little Rainbow Theme](images/rainbow.png)
 
 ## Usage
 
@@ -40,8 +50,14 @@ a-little-colorful-themes/
 │   ├── green-color-theme.json         # Green theme definition
 │   ├── orange-color-theme.json        # Orange theme definition
 │   └── rainbow-color-theme.json       # Rainbow theme definition
+├── images/
+│   ├── pink.png                       # Pink theme screenshot
+│   ├── blue.png                       # Blue theme screenshot
+│   ├── green.png                      # Green theme screenshot
+│   ├── orange.png                     # Orange theme screenshot
+│   └── rainbow.png                    # Rainbow theme screenshot
 ├── package.json                       # Extension metadata
-├── icon.png                          # Extension icon
+├── icon.png                           # Extension icon
 ├── LICENSE                           # MIT license
 ├── CHANGELOG.md                      # Changelog
 └── README.md                         # This documentation
