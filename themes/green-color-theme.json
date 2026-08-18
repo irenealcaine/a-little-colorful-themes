@@ -36,14 +36,18 @@
 		"editorGroupHeader.tabsBorder": "#030e08",
 		"editor.lineHighlightBackground": "#0a2414",
 
-		"editorIndentGuide.background": "#0b2a18",
-		"editorIndentGuide.activeBackground": "#4ade80",
 		"editorIndentGuide.background1": "#47d47a",
 		"editorIndentGuide.background2": "#39ab63",
 		"editorIndentGuide.background3": "#2b824b",
 		"editorIndentGuide.background4": "#206439",
 		"editorIndentGuide.background5": "#184b2b",
-		"editorIndentGuide.background6": "#11371f"
+		"editorIndentGuide.background6": "#11371f",
+		"editorIndentGuide.activeBackground1": "#6ff0a3",
+		"editorIndentGuide.activeBackground2": "#56d985",
+		"editorIndentGuide.activeBackground3": "#41bf6b",
+		"editorIndentGuide.activeBackground4": "#35a558",
+		"editorIndentGuide.activeBackground5": "#2c8a49",
+		"editorIndentGuide.activeBackground6": "#1f6635"
 	},
 	"tokenColors": [
 		{
