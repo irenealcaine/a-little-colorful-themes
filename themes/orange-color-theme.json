@@ -34,7 +34,16 @@
 		"breadcrumb.activeSelectionForeground": "#fbbf24",
 
 		"editorGroupHeader.tabsBorder": "#130a04",
-		"editor.lineHighlightBackground": "#2a180d"
+		"editor.lineHighlightBackground": "#2a180d",
+
+		"editorIndentGuide.background": "#2e1a0c",
+		"editorIndentGuide.activeBackground": "#fb923c",
+		"editorIndentGuide.background1": "#f08b39",
+		"editorIndentGuide.background2": "#c2712f",
+		"editorIndentGuide.background3": "#945624",
+		"editorIndentGuide.background4": "#72421c",
+		"editorIndentGuide.background5": "#573215",
+		"editorIndentGuide.background6": "#402510"
 	},
 	"tokenColors": [
 		{
