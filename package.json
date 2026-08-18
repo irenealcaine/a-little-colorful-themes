@@ -33,6 +33,11 @@
         "label": "A Little Orange Theme",
         "uiTheme": "vs-dark",
         "path": "./themes/orange-color-theme.json"
+      },
+      {
+        "label": "A Little Rainbow Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rainbow-color-theme.json"
       }
     ]
   },
