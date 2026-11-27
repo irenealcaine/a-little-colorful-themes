@@ -9,8 +9,9 @@
 		"titleBar.inactiveBackground": "#0f0803",
 		"titleBar.inactiveForeground": "#8a6247",
 
-		"tab.activeBackground": "#170d06",
+		"tab.activeBackground": "#2b1a0c",
 		"tab.activeForeground": "#fbbf24",
+		"tab.activeBorder": "#f97316",
 		"tab.activeBorderTop": "#f97316",
 
 		"tab.inactiveBackground": "#150b04",
